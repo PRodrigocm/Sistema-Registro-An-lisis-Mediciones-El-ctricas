@@ -1,0 +1,6 @@
+Bomba Motor 220 5 8
+Foco Led 12 0.5 3
+Estabilizador Regulador 220 2 24
+Cargador Portatil 50 2.0 12
+Celular MotoG 3.7 4.4 14
+Table Lenovo 3.8 4.4 16
