@@ -179,7 +179,7 @@ void mostrarMedicion(const struct Medicion *m) {
     printf("Resistencia: %.2f ohmios\n", m->resistencia);
     printf("Horas     : %.2f h\n", m->horas);
     printf("Energia   : %.4f kWh\n", m->energia);
-    printf("Costo     : %.2f\n", m->costo);
+    printf("Costo     : %.2f s/\n", m->costo);
     printf("Consumo   : %s\n", clasificarConsumo(m->potencia) ? "ALTO" : "BAJO");
     printf("Ahorro si usa 1 hora menos al dia: %.2f\n", calcularAhorro(m->costo, m->horas, 1));
 }
